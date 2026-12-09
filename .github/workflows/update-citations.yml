@@ -29,6 +29,7 @@ jobs:
       - name: Run crawler
         env:
           GOOGLE_SCHOLAR_ID: ${{ secrets.GOOGLE_SCHOLAR_ID }}
+          SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
         run: |
           cd google_scholar_crawler
           python main.py --user-id $GOOGLE_SCHOLAR_ID
