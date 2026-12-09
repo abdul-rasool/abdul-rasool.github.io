@@ -35,10 +35,11 @@ jobs:
           python main.py --user-id $GOOGLE_SCHOLAR_ID
 
       - name: Commit and push to stats branch
-        uses: stefanzweifel/git-auto-commit-action@v6
-        with:
-          commit_message: "Update Google Scholar Stats"
-          branch: google-scholar-stats
-          file_pattern: 'google_scholar_crawler/gs_data.json google_scholar_crawler/gs_data_shieldsio.json'
-          create_branch: true
-          force: true  # <--- THIS FIXES THE CONFLICT
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add google_scholar_crawler/gs_data.json google_scholar_crawler/gs_data_shieldsio.json
+          git commit -m "Update Google Scholar Stats" || echo "No changes to commit"
+          
+          # Force push to the branch (creates it if it doesn't exist, overwrites if it does)
+          git push origin HEAD:google-scholar-stats --force
