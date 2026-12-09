@@ -860,6 +860,17 @@ def main() -> int:
         f"(cited by {payload['citedby']}, backend={payload.get('source_backend', 'unknown')}) "
         f"to {destination}"
     )
+        # --- Generate Shields.io Badge Data ---
+    shield_data = {
+        "schemaVersion": 1,
+        "label": "Citations",
+        "message": str(payload.get("citedby", 0)),
+        "color": "blue"
+    }
+    shield_path = Path(args.output).parent / "gs_data_shieldsio.json"
+    shield_path.write_text(json.dumps(shield_data, indent=2), encoding="utf-8")
+    print(f"Wrote Shields badge data to {shield_path}")
+    # -------------------------------------
     if used_fallback and args.fail_on_fallback:
         print(
             "error: live Google Scholar fetch failed; preserving the last successful "
