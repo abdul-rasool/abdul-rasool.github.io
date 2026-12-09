@@ -6,9 +6,9 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "Linyi Yang (杨林易)"
-description              : "Assistant Professor (PhD Advisor)"
-repository               : "YangLinyi/yanglinyi.github.io"
+title                    : "Abdur Rasool"
+description              : "Postdoc researcher"
+repository               : "https://github.com/abdul-rasool/abdul-rasool.github.io"
 google_scholar_stats_use_cdn : true
 
 # google analytics
@@ -21,15 +21,15 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "Linyi Yang"
-  avatar           : "images/yanglinyi.jpg"
+  name             : "Abdur Rasool"
+  avatar           : "images/profile2.jpg"
   bio              : "SUSTech"
   location         : "Shenzhen, China"
   employer         :
   pubmed           : 
-  googlescholar    : https://scholar.google.com/citations?user=go3sFxcAAAAJ#"https://scholar.google.com/citations?user=YOUR_GOOGLE_SCHOLAR_ID"
-  email            : "yanglinyiucd@gmail.com"
-  researchgate     : "https://www.researchgate.net/profile/Linyi-Yang-2?ev=hdr_xprf"
+  googlescholar    : https://scholar.google.com/citations?user=TY2sgcEAAAAJ"https://scholar.google.com/citations?user=YOUR_GOOGLE_SCHOLAR_ID"
+  email            : "armalik61@gmail.com"
+  researchgate     : "https://www.researchgate.net/profile/Abdur-Rasool?ev=hdr_xprf"
   uri              :
   bitbucket        :
   codepen          :
@@ -37,7 +37,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "YangLinyi"
+  github           : "abdul-rasool"
   google_plus      :
   keybase          :
   instagram        :
@@ -46,12 +46,12 @@ author:
   linkedin         : # e.g., "linkedin username"
   dblp             : # e.g., "https://dblp.org/pid/xx/xxxx.html"
   orcid            : # e.g., "https://orcid.org/xxxx"
-  pinterest        :
+  pinterest        :"0000-0001-5334-9001"
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : "linyi_yang"
+  twitter          : "AbdurRasool7"
   vine             :
   weibo            : 
   xing             :
