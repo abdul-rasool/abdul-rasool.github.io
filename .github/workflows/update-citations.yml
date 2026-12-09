@@ -1,1 +1,42 @@
 
+name: Update Google Scholar Stats
+
+on:
+  schedule:
+    - cron: '0 8 * * *' # Runs daily at 8:00 UTC
+  push:
+    branches:
+      - main
+  workflow_dispatch: # Allows you to run it manually
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v3
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.9'
+
+      - name: Install dependencies
+        run: |
+          cd google_scholar_crawler
+          pip install -r requirements.txt
+
+      - name: Run crawler
+        env:
+          GOOGLE_SCHOLAR_ID: ${{ secrets.GOOGLE_SCHOLAR_ID }}
+        run: |
+          cd google_scholar_crawler
+          python main.py --user-id $GOOGLE_SCHOLAR_ID
+
+      - name: Commit and push to stats branch
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Update Google Scholar Stats"
+          branch: google-scholar-stats
+          file_pattern: 'google_scholar_crawler/gs_data.json google_scholar_crawler/gs_data_shieldsio.json'
+          create_branch: true
