@@ -1,0 +1,245 @@
+{
+  "citedby": 1619,
+  "citedby5y": 1583,
+  "fetched_at": "2026-12-12T01:00:42Z",
+  "hindex": 22,
+  "hindex5y": 22,
+  "i10index": 34,
+  "i10index5y": 34,
+  "profile_url": "https://scholar.google.com/citations?user=TY2sgcEAAAAJ&hl=en",
+  "publications": {
+    "0EnyYjriUFMC": {
+      "num_citations": 25,
+      "title": "Bio-constrained codes with neural network for density-based DNA data storage",
+      "year": 2022
+    },
+    "2osOgNQ5qMEC": {
+      "num_citations": 66,
+      "title": "GAWA–a feature selection method for hybrid sentiment classification",
+      "year": 2020
+    },
+    "35N4QoGY0k4C": {
+      "num_citations": 30,
+      "title": "Challenges in translating AI-driven ASD/ADHD diagnosis: A methodological systematic review",
+      "year": 2026
+    },
+    "3fE2CSJIrl8C": {
+      "num_citations": 256,
+      "title": "An effective detection approach for phishing websites using URL and HTML features",
+      "year": 2022
+    },
+    "4TOpqqG69KYC": {
+      "num_citations": 28,
+      "title": "A novel secure and distributed architecture for privacy-preserving healthcare system",
+      "year": 2023
+    },
+    "5nxA0vEk-isC": {
+      "num_citations": 14,
+      "title": "A Strategy-based Optimization Algorithm to Design Codes for DNA Data Storage System",
+      "year": 2022
+    },
+    "7PzlFSSx8tAC": {
+      "num_citations": 28,
+      "title": "An effective DNA‐based file storage system for practical archiving and retrieval of medical MRI data",
+      "year": 2024
+    },
+    "D03iK_w7-QYC": {
+      "num_citations": 2,
+      "title": "Balancing Human and AI Features for Digital Autism Diagnostics from Home Videos: Human-In-The-Loop Machine Learning Study",
+      "year": 2026
+    },
+    "GnPB-g6toBAC": {
+      "num_citations": 12,
+      "title": "Aiding large language models using clinical scoresheets for neurobehavioral diagnostic classification from text: Algorithm development and validation",
+      "year": 2025
+    },
+    "HDshCWvjkbEC": {
+      "num_citations": 4,
+      "title": "SH-SDS: a new static-dynamic strategy for substation host security detection",
+      "year": 2024
+    },
+    "HoB7MX3m0LUC": {
+      "num_citations": 25,
+      "title": "Attention-guided electroencephalography fusion with fractal and nonlinear dynamics decodes early Alzheimer’s biomarkers",
+      "year": 2026
+    },
+    "IWHjjKOFINEC": {
+      "num_citations": 8,
+      "title": "Efficient visual-aware fashion recommendation using compressed node features and graph-based learning",
+      "year": 2024
+    },
+    "J_g5lzvAfSwC": {
+      "num_citations": 28,
+      "title": "NeuroXAI: Explainable Deep Learning for EEG-Based Detection of Alzheimer's and Parkinson's Diseases",
+      "year": 2025
+    },
+    "KlAtU1dfN6UC": {
+      "num_citations": 11,
+      "title": "A correlational strategy for the prediction of high-dimensional stock data by neural networks and technical indicators",
+      "year": 2022
+    },
+    "LkGwnXOMwfcC": {
+      "num_citations": 58,
+      "title": "Towards convergence of IoT and blockchain for secure supply chain transaction",
+      "year": 2022
+    },
+    "M05iB0D1s5AC": {
+      "num_citations": 3,
+      "title": "ReviewGuard: Aligning LLM-Assisted Peer Review with Long-Term Scientific Impact",
+      "year": 2026
+    },
+    "M3ejUd6NZC8C": {
+      "num_citations": 27,
+      "title": "BO-DNA: Biologically optimized encoding model for a highly-reliable DNA data storage",
+      "year": 2023
+    },
+    "MXK_kJrjxJIC": {
+      "num_citations": 43,
+      "title": "ACR-SA: attention-based deep model through two-channel CNN and Bi-RNN for sentiment analysis",
+      "year": 2022
+    },
+    "NMxIlDl6LWMC": {
+      "num_citations": 13,
+      "title": "A hierarchical approach for Android malware detection using authorization-sensitive features",
+      "year": 2021
+    },
+    "NaGl4SEjCO4C": {
+      "num_citations": 8,
+      "title": "RFS-codec: A novel encoding approach to store image data in DNA",
+      "year": 2025
+    },
+    "TFP_iSt0sucC": {
+      "num_citations": 9,
+      "title": "Unsupervised deep embedded clustering for high-dimensional visual features of fashion images",
+      "year": 2023
+    },
+    "W7OEmFMy1HYC": {
+      "num_citations": 24,
+      "title": "WRS: a novel word-embedding method for real-time sentiment with integrated LSTM-CNN model",
+      "year": 2021
+    },
+    "WF5omc3nYNoC": {
+      "num_citations": 11,
+      "title": "LSTM based model for real-time stock market prediction on unexpected incidents",
+      "year": 2021
+    },
+    "Wp0gIr-vW9MC": {
+      "num_citations": 16,
+      "title": "Digitally diagnosing multiple developmental delays using crowdsourcing fused with machine learning: Protocol for a human-in-the-loop machine learning study",
+      "year": 2024
+    },
+    "YFjsv_pBGBYC": {
+      "num_citations": 51,
+      "title": "nbert: Harnessing nlp for emotion recognition in psychotherapy to transform mental health care",
+      "year": 2025
+    },
+    "YOwf2qJgpHMC": {
+      "num_citations": 20,
+      "title": "Evolutionary approach to construct robust codes for DNA-based data storage",
+      "year": 2023
+    },
+    "Zph67rFs4hoC": {
+      "num_citations": 5,
+      "title": "A hybrid recommendation model for social network services using twitter data",
+      "year": 2022
+    },
+    "_FxGoFyzp5QC": {
+      "num_citations": 16,
+      "title": "Improving relation extraction by knowledge representation learning",
+      "year": 2021
+    },
+    "_Qo2XoVZTnwC": {
+      "num_citations": 76,
+      "title": "Emotion-aware embedding fusion in large language models (Flan-T5, Llama 2, DeepSeek-R1, and ChatGPT 4) for intelligent response generation",
+      "year": 2025
+    },
+    "_kc_bZDykSQC": {
+      "num_citations": 3,
+      "title": "A High-Frequency Stock Price Prediction Method Based on Mode Decomposition and Deep Learning",
+      "year": 2022
+    },
+    "bEWYMUwI8FkC": {
+      "num_citations": 12,
+      "title": "VSD: a novel method for video segmentation and storage in DNA using RS code",
+      "year": 2024
+    },
+    "f2IySw72cVMC": {
+      "num_citations": 0,
+      "title": "BioXNet: Biomarker-Validated Explainable Deep Learning for EEG-Based Alzheimer’s Detection",
+      "year": 2026
+    },
+    "hMod-77fHWUC": {
+      "num_citations": 14,
+      "title": "An overlapping community detection approach in ego-splitting networks using symmetric nonnegative matrix factorization",
+      "year": 2021
+    },
+    "iH-uZ7U-co4C": {
+      "num_citations": 83,
+      "title": "Deep neurocomputational fusion for ASD diagnosis using multi-domain EEG analysis",
+      "year": 2025
+    },
+    "j3f4tGmQtD8C": {
+      "num_citations": 186,
+      "title": "Improved machine learning-based predictive models for breast cancer diagnosis",
+      "year": 2022
+    },
+    "kNdYIx-mwKoC": {
+      "num_citations": 44,
+      "title": "A feature-based robust method for abnormal contracts detection in ethereum blockchain",
+      "year": 2022
+    },
+    "k_IJM867U9cC": {
+      "num_citations": 16,
+      "title": "Emotion-aware response generation using affect-enriched embeddings with llms",
+      "year": 2024
+    },
+    "mB3voiENLucC": {
+      "num_citations": 48,
+      "title": "MFB: A generalized multimodal fusion approach for bitcoin price prediction using time-lagged sentiment and indicator features",
+      "year": 2025
+    },
+    "mVmsd5A6BfQC": {
+      "num_citations": 125,
+      "title": "AntiPhishStack: LSTM-based stacked generalization model for optimized phishing URL detection",
+      "year": 2024
+    },
+    "ns9cj8rnVeAC": {
+      "num_citations": 6,
+      "title": "Terminal sliding mode control (TSMC) scheme for current control of five-phase induction motor",
+      "year": 2020
+    },
+    "qjMakFHDy7sC": {
+      "num_citations": 28,
+      "title": "Sentiment Analysis on Twitter: A text Mining Approach to the Afghanistan Status Reviews",
+      "year": 2018
+    },
+    "qxL8FJ1GzNcC": {
+      "num_citations": 36,
+      "title": "Cel: A continual learning model for disease outbreak prediction by leveraging domain adaptation via elastic weight consolidation",
+      "year": 2025
+    },
+    "rO6llkc54NcC": {
+      "num_citations": 5,
+      "title": "Spatio-temporal feature fusion with cross-frequency coupling for interpretable Parkinson’s detection using EEG",
+      "year": 2026
+    },
+    "roLk4NBRz8UC": {
+      "num_citations": 9,
+      "title": "Hsmc: hybrid sentiment method for correlation to analyze covid-19 tweets",
+      "year": 2021
+    },
+    "u-x6o8ySG0sC": {
+      "num_citations": 18,
+      "title": "Statistic solution for machine learning to analyze heart disease data",
+      "year": 2020
+    },
+    "u5HHmVD_uO8C": {
+      "num_citations": 69,
+      "title": "Twitter sentiment analysis: a case study for apparel brands",
+      "year": 2019
+    }
+  },
+  "scholar_name": "Abdur Rasool, PhD",
+  "source_backend": "serpapi-google-scholar-author",
+  "user_id": "TY2sgcEAAAAJ"
+}
